@@ -1,3 +1,3 @@
-# Zwala Tech
+# Zwala
 
-Zwala Labs is a `micro-SaaS` factory that transforms ideas into solutions.
+Zwala is a `micro-SaaS` factory that transforms ideas into solutions.
