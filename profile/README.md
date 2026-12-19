@@ -1,13 +1,11 @@
-# Zwala Labs
+# Zwala
 
-**We build stuff that solves problems.**
+**Where ideas grow wild.**
 
-Got a business challenge? We'll turn it into a working product. No fluff, just a solution that actually works.
+We build software we want to exist and ship it to real people.
 
 ## Let's Chat
 
-Hit us up: **[zwala@anandsur.com](mailto:zwala@anandsur.com)**
+Hit us up: **[zwala@spiritanand.com](mailto:zwala@spiritanand.com)**
 
-Tell me what problem you're trying to solve, and I'll help you build something awesome.
-
-_PS: Also open if you are a community which needs a product._
+_Slow is smooth, and smooth is fast._
